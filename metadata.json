@@ -1,0 +1,6 @@
+{
+  "name": "ExamCraft AI Backend",
+  "description": "REST API backend for ExamCraft AI – Intelligent Question Paper Generation System with JWT auth, MongoDB/Mongoose persistence, Gemini AI generation, validation, question bank, and paper management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
